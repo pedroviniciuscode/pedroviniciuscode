@@ -7,7 +7,7 @@ Sou estudante de Ciência da Computação, com interesse em desenvolvimento web 
 
 ## Projeto em destaque
 **[Dashboard de atrasos em e-commerce](https://pedroviniciuscode.github.io/dashboard-atrasos)**
-Análise de pedidos reais da Olist (2016 a 2018): [Ver código](https://github.com/pedroviniciuscode/dashboard-atrasos)
+Análise de pedidos reais da Olist (2016 a 2018): entregas atrasadas recebem, em média, 2,02 pontos a menos na avaliação. [Ver código](https://github.com/pedroviniciuscode/dashboard-atrasos)
 
 ## Tecnologias
 ![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white)
