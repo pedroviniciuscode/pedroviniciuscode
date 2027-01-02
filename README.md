@@ -5,7 +5,7 @@
 
 ## Sobre
 
-Sou estudante do 2º semestre de Ciência da Computação no CEUB, com interesse em desenvolvimento de software, desenvolvimento web e análise de dados.
+Estudante de Ciência da Computação, com interesse em desenvolvimento de software, desenvolvimento web e análise de dados.
 
 Tenho conhecimentos em Python, JavaScript, MySQL e desenvolvimento de APIs REST. Busco uma oportunidade de estágio em tecnologia para aplicar meus conhecimentos em projetos reais, desenvolver minhas habilidades técnicas e crescer profissionalmente.
 
